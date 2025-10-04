@@ -1,0 +1,144 @@
+body {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    margin: 0;
+    background-color: #f0f0f0;
+    font-family: Arial, sans-serif;
+}
+
+.clock {
+    width: 330px;
+    height: 330px;
+    background-color: #fff;
+    border-radius: 50%;
+    border: 10px solid #003049;
+    position: relative;
+    box-shadow: 0 0 20px rgba(0,0,0,0.2);
+}
+
+.hand {
+    position: absolute;
+    bottom: 50%;
+    left: 49%;
+    transform-origin: bottom;
+    border-radius: 3px;
+}
+
+.hour-hand {
+    width: 6px;
+    height: 80px;
+    background-color: #003049;
+    z-index: 3;
+}
+
+.minute-hand {
+    width: 4px;
+    height: 110px;
+    background-color: #003049;
+    z-index: 2;
+}
+
+.second-hand {
+    width: 2px;
+    height: 130px;
+    background-color: red;
+    z-index: 1;
+}
+
+.center-point {
+    width: 12px;
+    height: 12px;
+    background-color: #003049;
+    border-radius: 50%;
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50% , -50%);
+    z-index: 5;
+}
+
+
+.number {
+    position: absolute;
+    font-size: 20px;
+    font-weight: bold;
+    color: #003049;
+    transform: translate(-50%, -50%);
+}
+
+
+.tick {
+    position: absolute;
+    width: 3px;
+    height: 10px;
+    background-color: #003049;
+    top: 49%;
+    left: 50%;
+}
+.tick.minute {
+    height: 5px;
+    background-color: #666;
+}
+
+#stopwatch {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 15px;
+    height: 100px;
+}
+
+#stopwatch span {
+    font-size: 3rem;
+    font-weight: bold;
+    font-family: monospace;
+    color: #333;
+}
+
+#time-display {
+    font-size: 3rem;
+    font-weight: bold;
+    margin-bottom: 20px;
+    font-family: monospace;
+    color: #333;
+}
+
+#controls {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 15px;
+}
+
+#controls button {
+    padding: 10px 20px;
+    border: none;
+    border-radius: 8px;
+    background-color: #003049;
+    color: #fff;
+    font-size: 1rem;
+    cursor: pointer;
+    transition: background-color 0.3s;
+}
+
+#controls button:hover {
+    background-color: #002235;
+}
+
+#controls #stop {
+    background-color: #01049e;
+}
+
+#controls #stop:hover {
+    background-color: #010351;
+}
+
+#controls #reset {
+    background-color: #dc3545;
+}
+
+#controls #reset:hover {
+    background-color: #a71d2a;
+}
